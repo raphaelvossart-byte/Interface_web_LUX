@@ -1,5 +1,5 @@
 # Interface_web_LUX
-Interface Web qui permet d'écouter l'album "LUX"
+Interface Web qui permet d'écouter l'album "LUX" de Rosalia
 
 ## Fonctionnalités
 
