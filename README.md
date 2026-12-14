@@ -12,25 +12,12 @@ Interface Web qui permet d'écouter l'album "LUX"
 
 ## Installation et utilisation
 
-1. Clonez le dépôt :
-   ```bash
-   git clone https://github.com
+1. Téléchargez le dossier puis l'extraire
    ```
-2. Accédez au dossier du projet :
-   ```bash
-   cd nom-du-projet
+2. Ouvrir le fichier .html dans un navigateur
    ```
-3. Installez les dépendances (si nécessaire) :
-   ```bash
-   npm install
-   # ou : pip install -r requirements.txt
+3. Cliquez sur un titre pour l'écouter
    ```
-4. Lancez le projet :
-   ```bash
-   npm start
-   # ou : python main.py
-   ```
-   
 ## Auteur
 
 - **Raphael** – raphaelvossartbyte
